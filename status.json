@@ -1,20 +1,20 @@
 {
-  "updated_at": "16/12/2026 05:10:25",
+  "updated_at": "16/12/2026 16:51:05",
   "projects": {
     "gpd-cems-monitor": {
       "status": "delayed",
-      "last_run": "15/12/2026 19:54",
-      "duration": "~0m 23s"
+      "last_run": "16/12/2026 13:12",
+      "duration": "~0m 22s"
     },
     "garmin-health-line-bot": {
       "status": "success",
-      "last_run": "15/12/2026 14:27",
-      "duration": "~1m 9s"
+      "last_run": "16/12/2026 11:41",
+      "duration": "~1m 7s"
     },
     "garmin-health-charts": {
       "status": "success",
-      "last_run": "15/12/2026 14:28",
-      "duration": "~0m 40s"
+      "last_run": "16/12/2026 11:42",
+      "duration": "~0m 41s"
     }
   },
   "line_quota": {
