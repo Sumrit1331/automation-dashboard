@@ -1,10 +1,10 @@
 {
-  "updated_at": "19/12/2026 02:13:19",
+  "updated_at": "19/12/2026 05:51:26",
   "projects": {
     "gpd-cems-monitor": {
-      "status": "delayed",
-      "last_run": "18/12/2026 22:48",
-      "duration": "~0m 29s"
+      "status": "failure",
+      "last_run": "19/12/2026 03:08",
+      "duration": "~0m 49s"
     },
     "garmin-health-line-bot": {
       "status": "success",
